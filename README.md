@@ -1,3 +1,3 @@
 ## Hi satyam 👋
-Author-shivam
+this is my first repositry
 satish singh
