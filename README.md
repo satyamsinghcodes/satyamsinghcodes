@@ -1,3 +1,3 @@
 ## Hi satyam 👋
 this is my first repositry.
-satyam singh
+satyam singh (satish singh)
